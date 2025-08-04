@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+denoised_outputs/
+denoised_outputs_combined/
+denoised_outputs_mlp/
+*.DS_Store
